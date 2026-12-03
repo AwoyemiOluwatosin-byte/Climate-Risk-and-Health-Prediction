@@ -1,0 +1,14 @@
+INTRODUCTION
+Climate change is a growing challenge affecting people, communities, and the environment. Changes in temperature and rainfall can affect livelihoods and increase the risks faced by different populations. However, these effects are not the same everywhere, making it important to understand the factors associated with climate sensitivity.
+Uganda is increasingly experiencing climate-related challenges, including rising temperatures, floods, droughts, and changing rainfall patterns. The country’s 2024 environmental report highlights the effects of climate variability on agriculture, water resources, infrastructure, and livelihoods (NEMA, 2025). The World Bank’s recent climate assessment also emphasises Uganda’s vulnerability to climate change and the need for stronger climate resilience (World Bank, 2025).
+Machine learning provides useful techniques for analysing environmental data and identifying patterns that may be difficult to detect through traditional methods. Recent studies have demonstrated its growing application in predicting climate-related impacts and environmental risks (Ssebyala et al., 2024; Koldasbayeva et al., 2024).
+In this project, machine learning is applied to a dataset containing 3,146 observations from Uganda. The dataset includes demographic, geographical, and environmental variables such as age, gender, location, temperature, and precipitation. The target variable, `is_climate_sensitive`, is used to classify observations into two categories.
+The aim of this study is to develop and evaluate a machine learning model for predicting climate sensitivity using the available data. The work involves exploring and preparing the dataset, developing and comparing classification models, evaluating their performance, and interpreting the results. The study also seeks to identify meaningful patterns and discuss the findings, limitations, and possible recommendations.
+
+References
+National Environment Management Authority (NEMA). (2025). National State of the Environment Report 2024. [Report](https://www.nema.go.ug/en/wp-content/uploads/2025/08/National-Status-of-the-Environment-Report-NSOER-2024.pdf
+
+World Bank. (2025). *Uganda Country Climate and Development Report*. [Report](https://documents.worldbank.org/en/publication/documents- reports/doc)
+Ssebyala, S. N., et al. (2024). Use of machine learning tools to predict health risks from climate-sensitive extreme weather events: A scoping review. *PLOS Climate, 3*(1), e0000338. [https://doi.org/10.1371/journal.pclm.0000338](https://doi.org/10.1371/journal.pclm.0000338?utm_source=chatgpt.com)
+
+Koldasbayeva, D., et al. (2024). Challenges in data-driven geospatial modeling for environmental research and practice. *Nature Communications, 15*, 10700. [https://doi.org/10.1038/s41467-024-55240-8]
